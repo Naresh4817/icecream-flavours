@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Ice Cream Online Store</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Bootstrap 5 CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        body {
+            scroll-behavior: smooth;
+            background-color: #fff6f9;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+                url('https://images.unsplash.com/photo-1499636136210-6f4ee915583e') no-repeat center center/cover;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-weight: bold;
+        }
+
+        h2 {
+            font-weight: bold;
+        }
+
+        /* Products Background */
+        #products {
+            background: linear-gradient(to right, #ffe0f0, #fff5e6);
+        }
+
+        .card {
+            border: none;
+            border-radius: 15px;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.2);
+        }
+
+        .product-img {
+            height: 300px;
+            object-fit: cover;
+        }
+
+        .btn-primary {
+            background-color: #ff6f61;
+            border: none;
+        }
+
+        .btn-primary:hover {
+            background-color: #e65c50;
+        }
+
+        /* Contact Section Background */
+        #contact {
+            background-image: url('https://images.unsplash.com/photo-1501441858156-e505fb04bf9a');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            position: relative;
+            color: white;
+        }
+
+        #contact .container {
+            position: relative;
+            z-index: 2;
+        }
+
+        #contact::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0, 0, 0, 0.6);
+        }
+
+        footer {
+            background-color: #212529;
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">🍦 IceCreamStore</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#products">Flavors</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section id="home" class="hero">
+        <div>
+            <h1 class="display-4">Delicious & Creamy Ice Creams</h1>
+            <p>Order Your Favorite Flavors Online</p>
+            <a href="#products" class="btn btn-primary btn-lg mt-3">Explore Flavors</a>
+        </div>
+    </section>
+
+    <!-- Products -->
+    <section id="products" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-5">Our Ice Cream Flavors</h2>
+            <div class="row g-4">
+
+                <!-- Chocolate -->
+                <div class="col-md-4">
+                    <div class="card shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb" class="card-img-top product-img">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Chocolate Ice Cream</h5>
+                            <p class="card-text">Rich and creamy chocolate delight.</p>
+                            <h6>₹199</h6>
+                            <button class="btn btn-primary w-100">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Vanilla -->
+                <div class="col-md-4">
+                    <div class="card shadow-sm">
+                        <img src="https://delightfuladventures.com/wp-content/uploads/2024/09/vegan-vanilla-ice-cream-recipe.jpg">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Vanilla Ice Cream</h5>
+                            <p class="card-text">Classic smooth vanilla flavor.</p>
+                            <h6>₹149</h6>
+                            <button class="btn btn-primary w-100">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Strawberry -->
+                <div class="col-md-4">
+                    <div class="card shadow-sm">
+                        <img src="https://goodthingsbaking.com/wp-content/uploads/2022/05/strawberry-ice-cream-recipe-16.jpg">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Strawberry Ice Cream</h5>
+                            <p class="card-text">Fresh strawberry fruity taste.</p>
+                            <h6>₹179</h6>
+                            <button class="btn btn-primary w-100">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Mango -->
+                <div class="col-md-4">
+                    <div class="card shadow-sm">
+                        <img src="https://hungryinthailand.com/wp-content/uploads/2025/02/asian-mango-ice-cream.webp">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Mango Ice Cream</h5>
+                            <p class="card-text">Sweet and juicy mango flavor.</p>
+                            <h6>₹189</h6>
+                            <button class="btn btn-primary w-100">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Butterscotch -->
+                <div class="col-md-4">
+                    <div class="card shadow-sm">
+                        <img src="https://www.indianhealthyrecipes.com/wp-content/uploads/2022/03/butterscotch-ice-cream-recipe.jpg">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Butterscotch Ice Cream</h5>
+                            <p class="card-text">Crunchy caramel butterscotch.</p>
+                            <h6>₹199</h6>
+                            <button class="btn btn-primary w-100">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Black Currant -->
+                <div class="col-md-4">
+                    <div class="card shadow-sm">
+                        <img src="https://5.imimg.com/data5/UV/OX/MY-9134447/black-currant-ice-cream-4-liter-500x500.jpg">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Black Currant Ice Cream</h5>
+                            <p class="card-text">Tangy and sweet berry flavor.</p>
+                            <h6>₹219</h6>
+                            <button class="btn btn-primary w-100">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="py-5">
+        <div class="container text-center">
+            <h2 class="mb-4">Contact Us</h2>
+            <div class="row justify-content-center">
+                <div class="col-md-6">
+                    <form>
+                        <input type="text" class="form-control mb-3" placeholder="Your Name">
+                        <input type="email" class="form-control mb-3" placeholder="Your Email">
+                        <textarea class="form-control mb-3" rows="4" placeholder="Your Message"></textarea>
+                        <button class="btn btn-success w-100">Submit</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>©️ 2026 IceCreamStore | All Rights Reserved</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>  
